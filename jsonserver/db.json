@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "email": "thiago@gmail.com",
+      "password": "$2a$10$4gp.00ChhKuFY89XlVJKNuJb7rvIt188AGhU0JghEcd/Mw7ZuGeiG",
+      "nome": "thiago",
+      "permissoes": "admin",
+      "id": 10
+    }
+  ],
+  "clientes": [
+    {
+      "id": 1,
+      "nomeCompleto": "Thiago Santos",
+      "cpf": "123.456.789-00",
+      "dataNascimento": "1998-05-12",
+      "email": "thiago@email.com",
+      "telefone": "(44) 99999-9999",
+      "logradouro": "Rua das Flores",
+      "numero": "123",
+      "complemento": "Apto 2",
+      "bairro": "Centro",
+      "cidade": "Umuarama",
+      "estado": "PR"
+    },
+    {
+      "nomeCompleto": "thiago testando",
+      "cpf": "12345678910",
+      "dataNascimento": "2025-11-11",
+      "email": "thiagoteste@gmail.com",
+      "telefone": "44991087777",
+      "logradouro": "casa",
+      "numero": "4444",
+      "complemento": "casa",
+      "bairro": "centro aa",
+      "cidade": "umuteste",
+      "estado": "pr",
+      "id": 2
+    }
+  ]
+}
